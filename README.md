@@ -2,42 +2,27 @@
 
 # ᴅᴀɴᴛᴇᴄʜ
 
-<img src="./assets/skull.gif" width="220"/>
+> *"Transformando ideias em código."*
 
 </div>
 
 ---
 
-![](https://komarev.com/ghpvc/?username=dantech-user&label=PROFILE+VIEWS&color=000000&style=flat)
+![](https://komarev.com/ghpvc/?username=dantech-user&label=VISITAS&color=000000&style=flat)
 
-<table>
-<tr>
-
-<td width="50%">
+## Sobre mim
 
 ```yaml
 Nome:        DanTech
-Idade:       16
-País:        Brasil 🇧🇷
 Curso:       Engenharia de Software
+País:        Brasil 🇧🇷
 Stack:       Backend / Full Stack
-Objetivo:    Evoluir todos os dias.
+Status:      Aprendendo todos os dias
 ```
-
-</td>
-
-<td align="center">
-
-<img src="./assets/face.gif" width="220"/>
-
-</td>
-
-</tr>
-</table>
 
 ---
 
-## Tecnologias
+## 🚀 Tecnologias
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode" />
@@ -45,26 +30,22 @@ Objetivo:    Evoluir todos os dias.
 
 ---
 
-## Estatísticas
+## 📊 Estatísticas
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=dantech-user&theme=github_dark&hide_border=true&show_icons=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dantech-user&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dantech-user&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dantech-user&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
 ---
+
+## 📈 Atividade
 
 <p align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=dantech-user&theme=github-dark&hide_border=true"/>
 
 </p>
-
-<div align="center">
-
-> *"Cada linha de código é mais um passo para o futuro."*
-
-</div>
